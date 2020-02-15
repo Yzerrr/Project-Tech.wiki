@@ -33,7 +33,7 @@ De vormgeving van Tinder is vrij duidelijk, op elk scherm is het direct duidelij
 Er worden niet veel verschillende kleuren gebruikt waardoor de look and feel vrij rustig oogt. 
 
 ### screenshots
-
+![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.54.22.jpg?raw=true)
 * * *
 
 ## 36questionsinlove
