@@ -66,6 +66,6 @@ Er worden niet veel verschillende kleuren gebruikt waardoor de look and feel vri
 * * *
 
 ### Style Guide
-
+![Style Guide](https://github.com/Yzerrr/Project-Tech/blob/master/img/Style-Guide.jpg?raw=true)
 
 
